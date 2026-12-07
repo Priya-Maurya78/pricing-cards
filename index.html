@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS Pricing Plans | Priya Kumari</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="pricing-section">
+    <header class="pricing-header">
+      <p class="subtitle">Simple, Transparent Pricing</p>
+      <h1>Choose the Right Plan for Your Workflow</h1>
+      <p class="description">Start free and scale as you grow. Switch between monthly and yearly billing anytime.</p>
+
+      <!-- Billing Cycle Toggle Switch -->
+      <div class="billing-toggle">
+        <span id="monthly-label" class="active-label">Monthly</span>
+        <label class="switch" aria-label="Toggle Monthly or Yearly Billing">
+          <input type="checkbox" id="billing-switch" />
+          <span class="slider"></span>
+        </label>
+        <span id="yearly-label">Yearly <span class="discount-badge">Save 20%</span></span>
+      </div>
+    </header>
+
+    <!-- Pricing Cards Grid -->
+    <section class="pricing-grid">
+
+      <!-- Starter Plan -->
+      <article class="pricing-card">
+        <div class="card-header">
+          <h2>Starter</h2>
+          <p class="plan-desc">Essential tools for individuals and personal projects.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="9" data-yearly="7">9</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features-list">
+          <li>Up to 3 active projects</li>
+          <li>5 GB cloud storage</li>
+          <li>Basic analytics dashboard</li>
+          <li>Community &amp; email support</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline">Get Started</button>
+      </article>
+
+      <!-- Pro Plan (Popular Ribbon) -->
+      <article class="pricing-card featured">
+        <div class="ribbon">Most Popular</div>
+        <div class="card-header">
+          <h2>Pro</h2>
+          <p class="plan-desc">Advanced features for growing developers and freelancers.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="24" data-yearly="19">24</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features-list">
+          <li>Unlimited active projects</li>
+          <li>50 GB cloud storage</li>
+          <li>Real-time analytics &amp; exports</li>
+          <li>Custom domain &amp; SSL included</li>
+          <li>Priority 24/7 chat support</li>
+        </ul>
+
+        <button type="button" class="btn btn-primary">Start Free Trial</button>
+      </article>
+
+      <!-- Enterprise Plan (Best Value Ribbon) -->
+      <article class="pricing-card">
+        <div class="ribbon ribbon-secondary">Best Value</div>
+        <div class="card-header">
+          <h2>Team</h2>
+          <p class="plan-desc">Full collaboration and security for high-performing teams.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="59" data-yearly="47">59</span>
+            <span class="period">/month</span>
+          </div>
+          <p class="billing-note">Billed monthly</p>
+        </div>
+
+        <ul class="features-list">
+          <li>Everything in Pro plan</li>
+          <li>500 GB shared team storage</li>
+          <li>Role-based access control</li>
+          <li>Dedicated account manager</li>
+          <li>99.99% uptime SLA guarantee</li>
+        </ul>
+
+        <button type="button" class="btn btn-outline">Contact Sales</button>
+      </article>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
